@@ -2,7 +2,7 @@
   "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
   "UUID": "io.voicechange.streamdeck",
   "Name": "VoiceChange",
-  "Version": "1.0.0.0",
+  "Version": "1.0.1.0",
   "Author": "VoiceChange",
   "Description": "Switch voices, turn your voice on and off, play soundboard sounds and record with the VoiceChange desktop app.",
   "URL": "https://voicechange.io/download",

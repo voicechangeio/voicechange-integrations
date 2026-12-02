@@ -3,13 +3,13 @@
   "version": "1.0.0",
   "description": "Stream Deck plugin for the VoiceChange desktop app",
   "scripts": {
-    "build": "esbuild src/plugin.js --bundle --platform=node --format=esm --target=node24 --outfile=io.voicechange.streamdeck.sdPlugin/bin/plugin.js",
+    "build": "esbuild src/plugin.js --bundle --platform=node --format=esm --target=node20 --outfile=io.voicechange.streamdeck.sdPlugin/bin/plugin.js --banner:js=\"import { createRequire as __cr } from 'node:module'; const require = __cr(import.meta.url);\" && node -e \"require('fs').writeFileSync('io.voicechange.streamdeck.sdPlugin/bin/package.json', '{ \\\"type\\\": \\\"module\\\" }\\n')\"",
     "validate": "streamdeck validate io.voicechange.streamdeck.sdPlugin",
     "pack": "npm run build && streamdeck pack io.voicechange.streamdeck.sdPlugin --force",
     "link": "npm run build && streamdeck link io.voicechange.streamdeck.sdPlugin"
   },
-  "author": "VoiceChange (https://voicechange.io)",
-  "license": "MIT",
+  "author": "",
+  "license": "ISC",
   "type": "module",
   "dependencies": {
     "@elgato/streamdeck": "^3.0.6"
@@ -18,13 +18,5 @@
     "@elgato/cli": "^1.10.5",
     "esbuild": "^0.28.2"
   },
-  "homepage": "https://voicechange.io/developers",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/voicechangeio/voicechange-integrations.git",
-    "directory": "streamdeck"
-  },
-  "bugs": {
-    "url": "https://github.com/voicechangeio/voicechange-integrations/issues"
-  }
+  "private": true
 }

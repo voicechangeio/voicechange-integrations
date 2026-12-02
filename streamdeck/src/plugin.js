@@ -6,7 +6,7 @@ import { homedir } from 'node:os'
 import { join } from 'node:path'
 
 const ID = 'io.voicechange.desktop'
-const UA = 'voicechange-streamdeck/1.0'
+const UA = 'voicechange-streamdeck/1.0.1'
 
 function controlFile() {
   if (process.platform === 'darwin') return join(homedir(), 'Library', 'Application Support', ID, 'control.json')
